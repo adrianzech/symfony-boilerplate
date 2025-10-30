@@ -1,0 +1,44 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+CHANGELOG.md
+*.md
+
+# Docker
+docker-compose*.yml
+Dockerfile*
+.dockerignore
+
+# Development
+.env.local
+.env.*.local
+var/
+vendor/
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing
+.phpunit.result.cache
+phpunit.xml
+tests/
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# Build artifacts
+public/build/
+public/bundles/
+
+# Logs
+*.log
